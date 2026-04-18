@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background: #fff;
+  color: #111;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.app.dark {
+  background: #111;
+  color: #fff;
+}
+
+.theme-btn {
+  width: 110px;
+  padding: 7px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  cursor: pointer;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+}
